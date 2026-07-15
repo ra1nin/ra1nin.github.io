@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Cheat Menu Base</title>
+    <style>
+        /* Стильна мінімалістична тема */
+        body { background: #121212; color: #e0e0e0; font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+        .menu { width: 350px; background: #1e1e1e; border: 1px solid #333; border-radius: 8px; padding: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        h2 { font-size: 18px; margin-bottom: 20px; color: #fff; border-bottom: 1px solid #333; padding-bottom: 10px; }
+        .tab-btn { background: #2a2a2a; border: none; color: #aaa; padding: 10px; width: 100%; text-align: left; margin-bottom: 5px; cursor: pointer; border-radius: 4px; transition: 0.3s; }
+        .tab-btn:hover { background: #333; color: #fff; }
+        .checkbox-container { display: flex; justify-content: space-between; align-items: center; margin: 15px 0; }
+        .toggle { width: 40px; height: 20px; background: #444; border-radius: 10px; position: relative; cursor: pointer; }
+        .toggle.active { background: #4caf50; }
+    </style>
+</head>
+<body>
+
+<div class="menu">
+    <h2>ROBLOX EXPLOIT MENU</h2>
+    
+    <div class="checkbox-container">
+        <span>Aimbot</span>
+        <div class="toggle" onclick="this.classList.toggle('active')"></div>
+    </div>
+
+    <div class="checkbox-container">
+        <span>ESP Box</span>
+        <div class="toggle" onclick="this.classList.toggle('active')"></div>
+    </div>
+</div>
+
+<script>
+    console.log("Меню завантажено! Можеш дебажити прямо тут. 🚀");
+</script>
+</body>
+</html>
